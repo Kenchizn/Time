@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+</head>
+<style>
+    body {
+        min-height: 100vh;
+        background: url("data:image/jpeg;base64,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") no-repeat center;
+        display: flex;
+        background-size: 100% 100%;
+        justify-content: center;
+        align-items: center;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+
+    .countdown {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #Countdown {
+        text-align: center;
+        color: white;
+        font-size: 100px;
+        font-weight: 200;
+    }
+
+    .Start button {
+        padding: 10px;
+        font-size: 30px;
+        font-weight: 20px;
+        border-radius: 10px;
+        color: white;
+        border: none;
+    }
+
+    .Timer span {
+        font-weight: 10em;
+        font-size: 100px;
+        color: white;
+    }
+
+    #Start {
+        background-color: greenyellow;
+    }
+
+    #Pause {
+        background-color: red;
+    }
+
+    #Reset {
+        background-color: aqua;
+    }
+    #hour::after {
+        content: 'Hr';
+        font-size: 50px;
+    }
+    #minute::after {
+        content: 'minute(s)';
+        font-size: 50px;
+    }
+    #second::after {
+        content: 'Sec(s)';
+        font-size: 50px;
+    }
+</style>
+
+<body>
+
+    <div class="countdown">
+        <p id="Countdown">Countdown</p>
+        <h1 class="Timer d-flex justify-content-center" id="timer">
+            <span id="hour">00</span>
+            <span> : </span>
+            <span id="minute">00</span>
+            <span> : </span>
+            <span id="second">00</span>
+        </h1>
+        <div class="d-flex gap-2 justify-content-center Start">
+            <button onclick="startTime()" id="Start">Start Time</button>
+            <button onclick="pauseTime()" id="Pause">Pause Time</button>
+            <button onclick="resetTime()" id="Reset">Reset Time</button>
+        </div>
+    </div>
+
+    <script>
+
+        const countDown = document.getElementById("timer");
+        let timer;
+        let totalSeconds = 7200;
+        let audio = new Audio("Audio.mp3")
+
+        const updateDisplay = () => {
+            let hr = Math.floor(totalSeconds / 3600);
+            let min = Math.floor((totalSeconds % 3600) / 60);
+            let sec = totalSeconds % 60;
+
+            timer.innerHTML = `${hr.toString().padStart(2, "0") + "Hr"}: ${min.toString().padStart(2, "0") + "Min"}: ${sec.toString().padStart(2, "0") + "Sec"}`;
+
+            hour.innerHTML = hr;
+            minute.innerHTML = min;
+            second.innerHTML = sec;
+        };
+
+        const startTime = () => {
+            timer = setInterval(() => {
+                totalSeconds--;
+                updateDisplay();
+
+                if (totalSeconds == 0) {
+                    clearInterval(timer)
+                    totalSeconds = 7200
+                    updateDisplay()
+                }
+
+                if (totalSeconds == 0) {
+                    clearInterval(timer);
+                    audio.play();
+                }
+            }
+                , 1)
+
+
+        };
+
+        const pauseTime = () => {
+            clearInterval(timer);
+        };
+
+        const resetTime = () => {
+            clearInterval(timer);
+            totalSeconds = 7200;
+            updateDisplay();
+        };
+
+        updateDisplay();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
